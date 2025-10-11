@@ -18,3 +18,9 @@ python scripts/bvh_to_robot_dataset.py \
 python scripts/vis_robot_motion.py \
 --robot unitree_g1 \
 --robot_motion_path <path_to_save_robot_data.pkl>
+
+
+
+python scripts/vis_robot_motion.py \
+--robot unitree_g1 \
+--robot_motion_path <path_to_save_robot_data.pkl>
